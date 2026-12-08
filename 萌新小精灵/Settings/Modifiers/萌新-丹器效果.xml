@@ -1,0 +1,15 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果萌新-丹器" Type="Normal">
+		<DisplayName>效果-萌新-丹器</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			
+		<Properties>
+			
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

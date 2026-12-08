@@ -1,0 +1,139 @@
+<Esotericas><List>
+
+	<Esoterica Name="技能本我">
+		<DisplayName>本我</DisplayName>
+		<Icon>res/Sprs/ui/icon_dinglu01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>见真我</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]根本灵气+10000
+最大灵气+10000
+学习速度+1000％
+灵气恢复速度+1000
+修炼速度+100％
+潜力值+10000[/color][/size]</EffectDesc>
+		<Modifier>效果本我</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能道域">
+		<DisplayName>道域</DisplayName>
+		<Icon>res/Sprs/ui/icon_xixing01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>领域法</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]增加极限温度最小值-10000
+增加极限温度最大值10000
+增加阵法复合1000
+增加阵法规模1000
+增加护盾强度1000％
+增加修炼速度100％
+增加法宝威力10000％
+增加法宝回灵10000％
+增加法宝灵气上限10000％[/color][/size]</EffectDesc>
+		<Modifier>效果道域</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能开天">
+		<DisplayName>开天</DisplayName>
+		<Icon>res/Sprs/ui/icon_sheshen01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>演化天道，补全法则</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]增加炼宝速度 1000
+增加炼宝成功率 1000
+增加炼宝品阶率 1000
+增加炼宝品质率 1000
+增加炼宝神器率 1000％
+增加炼丹产量 10
+增加炼丹成功率 1000％
+增加炼丹速度 1000
+增加御器等级 1000
+增加心境值 10000
+增加自然恢复力 10000％
+增加移动速度 10％[/color][/size]</EffectDesc>
+		<Modifier>效果开天</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能道祖">
+		<DisplayName>道祖</DisplayName>
+		<Icon>res/Sprs/ui/icon_quyun01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>万法归一，成仙作祖.</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]最大灵气+100000
+根本灵气+100000
+修炼速度+10000％
+增加道行值+100000
+潜力值+100000
+增加法宝+9
+术法伤害+100000％
+护盾强度+100000
+法宝威力+100000％
+法宝回灵+100000％
+None属性抗性+100000
+年龄上限+100000[/color][/size]</EffectDesc>
+		<Modifier>效果道祖</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+	<Esoterica Name="技能概念源头">
+		<DisplayName>概念源头</DisplayName>
+		<Icon>res/Sprs/ui/icon_tianyan01</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>无我亦无我</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]术法伤害+1000000％
+
+
+护盾强度+1000000
+
+
+法宝威力+1000000％
+
+法宝回灵+1000000％
+
+
+最大灵气+1000000
+
+
+根本灵气+1000000
+
+
+道行值+1000000
+抗性+1000000％
+天劫推迟
+历练
+[/color][/size]</EffectDesc>
+		<Modifier>效果概念源头</Modifier>	
+		<Spells></Spells>
+		<Magics></Magics>
+		<Dans></Dans>
+	</Esoterica>
+
+</List></Esotericas>

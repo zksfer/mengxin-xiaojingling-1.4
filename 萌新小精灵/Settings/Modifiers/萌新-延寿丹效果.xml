@@ -1,0 +1,16 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果萌新-延寿丹" Type="Normal">
+		<DisplayName>效果-萌新-延寿丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			
+		<Properties>
+			<li Name="MaxAge" AddV="1000"/>
+
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

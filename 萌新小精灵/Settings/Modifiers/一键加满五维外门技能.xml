@@ -1,0 +1,30 @@
+<ModifierDefs><List>  
+
+
+ <Modifier Name="QuanBu01" Type="Normal">
+		<DisplayName>一键加满</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Desc>一键加满五维外门技能。</Desc>
+		<BaseFive>999,999,999,999,999</BaseFive>
+	<LuaClassName>modifier_fivebasedan</LuaClassName>
+		<Skills>
+		<li Name="SocialContact" Level="999"/>
+		<li Name="Fight" Level="999"/>
+		<li Name="Farming" Level="999"/>
+		<li Name="Medicine" Level="999"/>
+		<li Name="Cooking" Level="999"/>
+		<li Name="Building" Level="999"/>
+		<li Name="Manual" Level="999"/>
+		<li Name="Mining" Level="999"/>
+		<li Name="Art" Level="999"/>
+    	<li Name="Qi" Level="999"/>
+		<li Name="DanQi" Level="999"/>
+		<li Name="DouFa" Level="999"/>
+		</Skills>
+	</Modifier>
+
+
+
+</List></ModifierDefs>

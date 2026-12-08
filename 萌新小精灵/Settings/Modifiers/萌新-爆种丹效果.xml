@@ -1,0 +1,22 @@
+<ModifierDefs><List>
+
+	<Modifier Name="效果萌新-爆种丹" Type="Normal">
+		<DisplayName>效果-萌新-爆种丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+			
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="100"/>
+<li Name="NpcFight_ShieldResistanceToMu" AddV="100"/>
+<li Name="NpcFight_ShieldResistanceToShui" AddV="100"/>
+<li Name="NpcFight_ShieldResistanceToHuo" AddV="100"/>
+<li Name="NpcFight_ShieldResistanceToTu" AddV="100"/>
+<li Name="NpcFight_SpellPowerAddP" AddP="1000"/>
+<li Name="NpcFight_FabaoPowerAddP" AddP="1000"/>
+
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

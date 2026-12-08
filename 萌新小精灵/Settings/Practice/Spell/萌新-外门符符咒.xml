@@ -1,0 +1,22 @@
+<Spells><List>	
+
+	<Spell Name="符咒萌新-外门符">
+		<DisplayName>萌新-外门符</DisplayName>
+		<Desc>天生的牛马
+心境+1000
+工作速度+10000％
+自然恢复力+1000
+移动速度+1000％
+年龄上限+100000</Desc>
+		<Template>Spell/main_texture_shenshi01</Template>
+		<Effects>
+			<li Name="MindStateBaseValue" AddV="1000"/>
+<li Name="GlobalEfficiency" AddP="10000"/>
+<li Name="RecoveryPower" AddP="1000"/>
+<li Name="MoveSpeed" AddP="1000"/>
+<li Name="MaxAge" AddV="100000"/>
+
+		</Effects>
+	</Spell>
+
+</List></Spells>

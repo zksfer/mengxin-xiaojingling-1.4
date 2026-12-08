@@ -1,0 +1,15 @@
+<Spells><List>	
+
+	<Spell Name="符咒萌新-跑路">
+		<DisplayName>萌新-跑路</DisplayName>
+		<Desc>潜行+10000
+移动速度+10</Desc>
+		<Template>Spell/main_texture_qingshen01</Template>
+		<Effects>
+			<li Name="NpcFight_SneakValue" AddV="10000"/>
+<li Name="MoveSpeed" AddP="10"/>
+
+		</Effects>
+	</Spell>
+
+</List></Spells>

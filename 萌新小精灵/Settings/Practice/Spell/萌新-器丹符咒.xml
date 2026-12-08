@@ -1,0 +1,20 @@
+<Spells><List>	
+
+	<Spell Name="符咒萌新-器丹">
+		<DisplayName>萌新-器丹</DisplayName>
+		<Desc>丹宝一条龙</Desc>
+		<Template>Spell/main_texture_pigu01</Template>
+		<Effects>
+			<li Name="FabaoMake_SpeedAddV" AddV="1000"/>
+<li Name="FabaoMake_SuccessRateAddV" AddV="1000"/>
+<li Name="FabaoMake_LingInheritRateAddV" AddV="1000"/>
+<li Name="FabaoMake_QualityAddV" AddV="1000"/>
+<li Name="FabaoMake_TwelveRateChance" AddP="1000"/>
+<li Name="DanMake_SuccessRateAddV" AddV="1000"/>
+<li Name="DanMake_SpeedAddV" AddV="1000"/>
+<li Name="DanMake_YieldAddP" AddV="10"/>
+
+		</Effects>
+	</Spell>
+
+</List></Spells>

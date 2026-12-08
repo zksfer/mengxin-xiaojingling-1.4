@@ -1,0 +1,34 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="物品萌新-爆种丹" Parent="DanBase">
+		<MaxStack>5</MaxStack>
+		<ThingName>萌新-爆种丹</ThingName>
+		<TexPath>res\Sprs\object\object_yuanhunlu01</TexPath>
+		<Desc>五行抗性+100，术法伤害+1000％，法宝威力+1000％</Desc>	
+		<Rate>3</Rate>
+		<Beauty>5</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+			</PhysicalLables>
+			<Food>
+				
+			</Food>	
+			<Elixir>
+				
+				<Modifier>效果萌新-爆种丹</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+
+</List></ThingDefs>

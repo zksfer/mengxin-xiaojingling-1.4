@@ -1,0 +1,723 @@
+<SkillTree><List>
+	<Node Name="序列0" Gong="功法鸿蒙衍道录">
+		<Esoterica>技能本我</Esoterica>
+		<DisplayName>本我</DisplayName>
+		<Level>Qi</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列1" Gong="功法鸿蒙衍道录">
+		<Esoterica>技能道域</Esoterica>
+		<DisplayName>道域</DisplayName>
+		<Level>Dan1</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列2" Gong="功法鸿蒙衍道录">
+		<Esoterica>技能开天</Esoterica>
+		<DisplayName>开天</DisplayName>
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列3" Gong="功法鸿蒙衍道录">
+		<Esoterica>技能道祖</Esoterica>
+		<DisplayName>道祖</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列4" Gong="功法鸿蒙衍道录">
+		<Esoterica>技能概念源头</Esoterica>
+		<DisplayName>概念源头</DisplayName>
+		<Level>God2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列5" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_1</Esoterica>
+		<DisplayName>杀意</DisplayName>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列6" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_2</Esoterica>
+		<DisplayName>七杀魔体</DisplayName>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列7" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_8</Esoterica>
+		<DisplayName>神合剑</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列8" Gong="功法鸿蒙衍道录">
+		<Esoterica>FightSkillEsoterica_Gong4_1</Esoterica>
+		<DisplayName>玉清太虚神雷</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列9" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_4</Esoterica>
+		<DisplayName>太上忘情</DisplayName>
+		<Level>God2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列10" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_6</Esoterica>
+		<DisplayName>养吾经</DisplayName>
+		<Level>Qi</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列11" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_5</Esoterica>
+		<DisplayName>剑心通明</DisplayName>
+		<Level>Dan1</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列12" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_7</Esoterica>
+		<DisplayName>神御剑</DisplayName>
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列13" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_3</Esoterica>
+		<DisplayName>魔流剑意</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列14" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_RebornSelf</Esoterica>
+		<DisplayName>玄牝重生法</DisplayName>
+		<Level>God2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列15" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_AbsorbGong_4_1</Esoterica>
+		<DisplayName>天魔化身术</DisplayName>
+		<Level>Qi</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列16" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_6</Esoterica>
+		<DisplayName>心剑交感</DisplayName>
+		<Level>Dan1</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列17" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong6_Esoterica_6</Esoterica>
+		<DisplayName>太上丹经</DisplayName>
+		<Level>Dan2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列18" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_RobBodyHigh_1</Esoterica>
+		<DisplayName>阳神夺舍</DisplayName>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列19" Gong="功法鸿蒙衍道录">
+		<Esoterica>Other_Esoterica_LongDan</Esoterica>
+		<DisplayName>龙魂真灵法</DisplayName>
+		<Level>God2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列20" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong4_Esoterica_1</Esoterica>
+		<DisplayName>玉京飞流法</DisplayName>
+		<Level>Qi</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列21" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_7</Esoterica>
+		<DisplayName>坐忘论</DisplayName>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列22" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_3</Esoterica>
+		<DisplayName>同心诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列23" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong8_Esoterica_10</Esoterica>
+		<DisplayName>北斗绝式-七星诀</DisplayName>
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列24" Gong="功法鸿蒙衍道录">
+		<Esoterica>Other_Esoterica_FengDan</Esoterica>
+		<DisplayName>凤魂真灵法</DisplayName>
+		<Level>God2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列25" Gong="功法鸿蒙衍道录">
+		<Esoterica>FightSkillEsoterica_1</Esoterica>
+		<DisplayName>先天罡气</DisplayName>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列26" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong4_Esoterica_2</Esoterica>
+		<DisplayName>和光同尘</DisplayName>
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列27" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_11</Esoterica>
+		<DisplayName>心剑</DisplayName>
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列28" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_13</Esoterica>
+		<DisplayName>极情剑</DisplayName>
+		<Level>God</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列29" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong8_LvUpEsoterica_9</Esoterica>
+		<DisplayName>北斗剑界</DisplayName>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列30" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_MakeSoulCrystal</Esoterica>
+		<DisplayName>凝珀诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列31" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_SoulCrystalYouPowerUp</Esoterica>
+		<DisplayName>幽淬之法</DisplayName>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列32" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_AbsorbLing_Thing_1</Esoterica>
+		<DisplayName>托体同山诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列33" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_10</Esoterica>
+		<DisplayName>斩道见我</DisplayName>
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列34" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong2_LvUpEsoterica_6</Esoterica>
+		<DisplayName>神火合一·雷泽</DisplayName>
+		<Level>God2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列35" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_BuidPuppet</Esoterica>
+		<DisplayName>赋灵术</DisplayName>
+		<Level>Qi</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列36" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong9_Esoterica_9</Esoterica>
+		<DisplayName>通息诀</DisplayName>
+		<Level>Dan1</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列37" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong11_Esoterica_11</Esoterica>
+		<DisplayName>瞬霎诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列38" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong2_Esoterica_3</Esoterica>
+		<DisplayName>丙丁雷泽火</DisplayName>
+		<Level>God</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列39" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong2_LvUpEsoterica_7</Esoterica>
+		<DisplayName>神火合一·上清</DisplayName>
+		<Level>God2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列40" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong2_Esoterica_1</Esoterica>
+		<DisplayName>百炼诀</DisplayName>
+		<Level>Qi</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列41" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong9_Esoterica_8</Esoterica>
+		<DisplayName>合物志</DisplayName>
+		<Level>Dan1</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列42" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong11_Esoterica_12</Esoterica>
+		<DisplayName>太阴诀</DisplayName>
+		<Level>Dan2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列43" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong4_Esoterica_7</Esoterica>
+		<DisplayName>元始之胎</DisplayName>
+		<Level>God</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列44" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong2_LvUpEsoterica_8</Esoterica>
+		<DisplayName>神火合一·心焰</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列45" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_6</Esoterica>
+		<DisplayName>养吾经</DisplayName>
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列46" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong8_Esoterica_11</Esoterica>
+		<DisplayName>洞心咒</DisplayName>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列47" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong7_Esoterica_5</Esoterica>
+		<DisplayName>脱胎换骨</DisplayName>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列48" Gong="功法鸿蒙衍道录">
+		<Esoterica>Magic_LiuRenShensuan</Esoterica>
+		<DisplayName>六壬神算</DisplayName>
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列49" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong1_LvUpEsoterica_6</Esoterica>
+		<DisplayName>九阴真水界</DisplayName>
+		<Level>God2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列50" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong8_Esoterica_1</Esoterica>
+		<DisplayName>真武录</DisplayName>
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列51" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong11_Esoterica_8</Esoterica>
+		<DisplayName>神行术</DisplayName>
+		<Level>Dan1</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列52" Gong="功法鸿蒙衍道录">
+		<Esoterica>FightSkillEsoterica_3</Esoterica>
+		<DisplayName>庚金神雷</DisplayName>
+		<Level>Dan2</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列53" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong11_Esoterica_4</Esoterica>
+		<DisplayName>虚空谒神法</DisplayName>
+		<Level>God</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列54" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong10_LvUpEsoterica_4</Esoterica>
+		<DisplayName>九阳神火界</DisplayName>
+		<Level>God2</Level>
+		<Index>10</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列55" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_4</Esoterica>
+		<DisplayName>御剑术</DisplayName>
+		<Level>Qi</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列56" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong8_Esoterica_2</Esoterica>
+		<DisplayName>司南经</DisplayName>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列57" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong4_Esoterica_6</Esoterica>
+		<DisplayName>谷神大法</DisplayName>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列58" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong3_Esoterica_9</Esoterica>
+		<DisplayName>极剑·一</DisplayName>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="序列59" Gong="功法鸿蒙衍道录">
+		<Esoterica>Gong4_LvUpEsoterica_1</Esoterica>
+		<DisplayName>元磁灭绝神光</DisplayName>
+		<Level>God2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+</List></SkillTree>

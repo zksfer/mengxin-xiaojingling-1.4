@@ -1,0 +1,34 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="物品萌新-五维丹" Parent="DanBase">
+		<MaxStack>999</MaxStack>
+		<ThingName>萌新-五维丹</ThingName>
+		<TexPath>res\Sprs\object\object_yuanhunlu01</TexPath>
+		<Desc>五维+100</Desc>	
+		<Rate>3</Rate>
+		<Beauty>5</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+			</PhysicalLables>
+			<Food>
+				
+			</Food>	
+			<Elixir>
+				
+				<Modifier>效果萌新-五维丹</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>10</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingStone" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+
+</List></ThingDefs>
